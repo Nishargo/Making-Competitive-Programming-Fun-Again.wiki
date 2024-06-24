@@ -11,7 +11,7 @@ Efficiency is key in competitive programming. You will learn to write code that 
 Participating in competitions exposes you to a wide variety of algorithms and data structures such as  Dynamic Programming, Searching Algorithms (e.g., linear search, binary search), Sorting Algorithms (e.g., bubble sort, insertion sort, merge sort, quicksort) etc.
 
 4. Boost Your Career Prospects
-Many tech companies like Google, Facebook, Amazon, Cheesecake Technologies, and Bolo use competitive programming problems in their hiring process. Excelling in competitions can significantly enhance your resume and make you stand out to potential employers.
+Many tech companies like Google, Facebook, Amazon, [Cheesecake Technologies](https://www.linkedin.com/company/cheesecake-technologies/), and [Bolo](https://www.indiegogo.com/projects/bolo-revolutionizing-mental-health-with-ai/x/37903683#/) use competitive programming problems in their hiring process. Excelling in competitions can significantly enhance your resume and make you stand out to potential employers.
 
 5. Join a Vibrant Community
 Competitive programming is a global phenomenon, with a vibrant community of coders who share your passion. Participating in competitions allows you to connect with like-minded individuals, exchange ideas, and learn from others’ experiences.
